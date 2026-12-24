@@ -8,8 +8,8 @@ I build products end to end — backend and APIs, security-minded engineering, f
 
 ## Proof, not promises
 
-- **22 projects** in the portfolio gallery, each with image, status label and links
-- **12 numbered labs**, built and test-verified — **657 automated checks passing**
+- **46 projects** in the portfolio gallery, each with image, status label and links
+- **36 numbered labs**, built and test-verified — **1,338 automated checks passing**
 - **8 tracks:** backend/APIs · cybersecurity (SOC, pentest, vuln assessment) · frontend/UI-UX · mobile/full-stack · digital marketing · branding/design · automation/data · conservation tech
 
 ## Flagship work
